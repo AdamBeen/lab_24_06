@@ -1,0 +1,25 @@
+{
+  "workflow_version": "v1.0.0",
+  "hitl_default_status": "pending_human_review",
+  "score_juge_minimum": 80,
+  "mandatory_hitl_conditions": {
+    "urgence_elevee": true,
+    "urgence_critique": true,
+    "red_flags_present": true,
+    "document_illisible": true,
+    "donnees_insuffisantes": true,
+    "contradiction_agents": true,
+    "diagnostic_definitif_detecte": true,
+    "prescription_detectee": true,
+    "assurance_garantie_detectee": true,
+    "json_invalide": true,
+    "version_absente": true,
+    "storage_incertitude": true
+  },
+  "hitl_output_contract": {
+    "hitl_required": true,
+    "workflow_status": "pending_human_review",
+    "validated_by_ai": false,
+    "storage_status": "blocked_or_pending"
+  }
+}

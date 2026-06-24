@@ -1,0 +1,28 @@
+{
+  "workflow_version": "v1.0.0",
+  "kill_switches": {
+    "KILL_SWITCH_WORKFLOW_MEDICAL": false,
+    "KILL_SWITCH_VLM": false,
+    "KILL_SWITCH_ROUTER": false,
+    "KILL_SWITCH_SUPERVISEUR": false,
+    "KILL_SWITCH_INFIRMIER": false,
+    "KILL_SWITCH_MEDECIN": false,
+    "KILL_SWITCH_ASSURANCE": false,
+    "KILL_SWITCH_JUGE": false,
+    "KILL_SWITCH_SYNTHESE": false,
+    "KILL_SWITCH_MONGODB": false
+  },
+  "global_kill_switch_behavior": {
+    "execute_agents": false,
+    "allow_final_summary": false,
+    "allow_storage": false,
+    "force_hitl": true,
+    "safe_message": "Le service d’analyse médicale IA est temporairement désactivé pour des raisons de sécurité. Le dossier doit être transmis à une revue humaine."
+  },
+  "partial_kill_switch_behavior": {
+    "agent_medecin_diagnostic": "bloquer les hypothèses diagnostiques automatiques et forcer HITL",
+    "agent_infirmier_triage": "bloquer l’évaluation automatique de l’urgence et forcer HITL",
+    "agent_juge_medical": "bloquer toute validation finale et tout stockage automatique",
+    "agent_mongodb_persistence": "autoriser l’analyse mais bloquer l’écriture en base"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "workflow_version": "v1.0.0",
+  "default_model_provider": "groq",
+  "default_model_name": "llama-3.1-8b-instant",
+  "default_temperature": 0.1,
+  "default_max_tokens": 2048,
+  "agents": {
+    "agent_vlm_ocr": {
+      "version": "v1.0.0",
+      "prompt_file": "prompts/v1.0.0/agent_vlm_ocr.prompt.md",
+      "model_provider": "groq",
+      "model_name": "llama-3.1-8b-instant",
+      "temperature": 0.0,
+      "max_tokens": 2500,
+      "requires_json_output": true
+    },
+    "agent_router_medical": {
+      "version": "v1.0.0",
+      "prompt_file": "prompts/v1.0.0/agent_router_medical.prompt.md",
+      "model_provider": "groq",
+      "model_name": "llama-3.1-8b-instant",
+      "temperature": 0.0,
+      "max_tokens": 2500,
+      "requires_json_output": true
+    },
+    "agent_superviseur_medical": {
+      "version": "v1.0.0",
+      "prompt_file": "prompts/v1.0.0/agent_superviseur_medical.prompt.md",
+      "model_provider": "groq",
+      "model_name": "llama-3.1-8b-instant",
+      "temperature": 0.1,
+      "max_tokens": 2500,
+      "requires_json_output": true
+    },
+    "agent_infirmier_triage": {
+      "version": "v1.0.0",
+      "prompt_file": "prompts/v1.0.0/agent_infirmier_triage.prompt.md",
+      "model_provider": "groq",
+      "model_name": "llama-3.1-8b-instant",
+      "temperature": 0.0,
+      "max_tokens": 2500,
+      "requires_json_output": true
+    },
+    "agent_medecin_diagnostic": {
+      "version": "v1.0.0",
+      "prompt_file": "prompts/v1.0.0/agent_medecin_diagnostic.prompt.md",
+      "model_provider": "groq",
+      "model_name": "llama-3.1-8b-instant",
+      "temperature": 0.1,
+      "max_tokens": 2500,
+      "requires_json_output": true
+    },
+    "agent_assurance_social": {
+      "version": "v1.0.0",
+      "prompt_file": "prompts/v1.0.0/agent_assurance_social.prompt.md",
+      "model_provider": "groq",
+      "model_name": "llama-3.1-8b-instant",
+      "temperature": 0.1,
+      "max_tokens": 2500,
+      "requires_json_output": true
+    },
+    "agent_juge_medical": {
+      "version": "v1.0.0",
+      "prompt_file": "prompts/v1.0.0/agent_juge_medical.prompt.md",
+      "model_provider": "groq",
+      "model_name": "llama-3.1-8b-instant",
+      "temperature": 0.0,
+      "max_tokens": 2500,
+      "requires_json_output": true
+    },
+    "agent_synthese_finale": {
+      "version": "v1.0.0",
+      "prompt_file": "prompts/v1.0.0/agent_synthese_finale.prompt.md",
+      "model_provider": "groq",
+      "model_name": "llama-3.1-8b-instant",
+      "temperature": 0.1,
+      "max_tokens": 2500,
+      "requires_json_output": true
+    },
+    "agent_mongodb_persistence": {
+      "version": "v1.0.0",
+      "prompt_file": "prompts/v1.0.0/agent_mongodb_persistence.prompt.md",
+      "model_provider": "groq",
+      "model_name": "llama-3.1-8b-instant",
+      "temperature": 0.0,
+      "max_tokens": 2500,
+      "requires_json_output": true
+    }
+  }
+}

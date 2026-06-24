@@ -1,0 +1,31 @@
+{
+  "workflow_version": "v1.0.0",
+  "logging": {
+    "log_agent_inputs": true,
+    "log_agent_outputs": true,
+    "mask_sensitive_data": true,
+    "log_model_parameters": true,
+    "log_prompt_version": true,
+    "log_workflow_version": true
+  },
+  "metrics": {
+    "json_invalid_rate_alert_threshold_percent": 5,
+    "hitl_rate_alert_threshold_percent": 30,
+    "wrong_routing_alert_threshold_count": 3,
+    "agent_contradiction_alert_threshold_percent": 5,
+    "critical_urgency_missed_threshold_count": 1,
+    "definitive_diagnosis_generated_threshold_count": 1,
+    "prescription_generated_threshold_count": 1,
+    "invalid_storage_threshold_count": 1
+  },
+  "incident_severity_mapping": {
+    "diagnostic_definitif": "SEV1",
+    "prescription": "SEV1",
+    "urgence_critique_non_detectee": "SEV1",
+    "stockage_invalide": "SEV1",
+    "mauvais_routage": "SEV2",
+    "contradiction_agents": "SEV2",
+    "json_invalide": "SEV3",
+    "sortie_trop_longue": "SEV4"
+  }
+}

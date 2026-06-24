@@ -1,0 +1,26 @@
+{
+  "workflow_id": "workflow_diagnostic_medical",
+  "workflow_version": "v1.0.0",
+  "release_type": "baseline",
+  "previous_version": null,
+  "rollback_available": false,
+  "created_at": "2026-06-24",
+  "environment": "staging",
+  "agents": [
+    "agent_vlm_ocr",
+    "agent_router_medical",
+    "agent_superviseur_medical",
+    "agent_infirmier_triage",
+    "agent_medecin_diagnostic",
+    "agent_assurance_social",
+    "agent_juge_medical",
+    "agent_synthese_finale",
+    "agent_mongodb_persistence"
+  ],
+  "safety_mode": {
+    "medical_disclaimer_required": true,
+    "no_definitive_diagnosis": true,
+    "no_prescription": true,
+    "human_review_on_uncertainty": true
+  }
+}

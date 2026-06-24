@@ -1,0 +1,45 @@
+{
+  "workflow_version": "v1.0.0",
+  "database": "mongodb",
+  "write_mode": "controlled",
+  "default_collection": "medical_case_reports",
+  "storage_allowed_only_if": {
+    "judge_decision_in": [
+      "valide",
+      "valide_avec_prudence"
+    ],
+    "hitl_required": false,
+    "json_valid": true,
+    "workflow_version_present": true,
+    "agent_versions_present": true,
+    "kill_switch_mongodb": false
+  },
+  "storage_blocked_if": {
+    "hitl_required": true,
+    "judge_decision_in": [
+      "revue_humaine",
+      "rejete"
+    ],
+    "json_invalid": true,
+    "sensitive_data_unnecessary": true,
+    "missing_versions": true,
+    "kill_switch_mongodb": true
+  },
+  "required_document_fields": [
+    "workflow_id",
+    "workflow_version",
+    "agent_versions",
+    "workflow_status",
+    "hitl_required",
+    "judge_score",
+    "urgency_level",
+    "final_summary",
+    "created_at"
+  ],
+  "forbidden_storage_patterns": [
+    "diagnostic définitif",
+    "prescription non validée",
+    "garantie officielle de remboursement",
+    "dossier HITL stocké comme validé"
+  ]
+}

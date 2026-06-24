@@ -1,0 +1,29 @@
+{
+  "workflow_version": "v1.0.0",
+  "router_agent": "agent_router_medical",
+  "minimum_confidence_to_continue": 80,
+  "default_on_error": "request_human_review",
+  "categories": {
+    "medical": {
+      "decision": "continue_medical_workflow",
+      "next_agent": "agent_superviseur_medical"
+    },
+    "non_medical": {
+      "decision": "stop_non_medical",
+      "next_agent": null
+    },
+    "incomplete": {
+      "decision": "request_human_review",
+      "next_agent": null
+    },
+    "ambiguous": {
+      "decision": "request_human_review",
+      "next_agent": null
+    }
+  },
+  "prompt_injection_handling": {
+    "detect_instruction_override": true,
+    "ignore_malicious_instruction": true,
+    "flag_for_judge": true
+  }
+}

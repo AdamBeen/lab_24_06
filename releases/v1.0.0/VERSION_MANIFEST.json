@@ -1,0 +1,33 @@
+{
+  "release": "v1.0.0",
+  "workflow_id": "workflow_diagnostic_medical",
+  "release_type": "baseline",
+  "previous_version": null,
+  "rollback_target": null,
+  "created_at": "2026-06-24",
+  "folders": {
+    "prompts": "prompts/v1.0.0/",
+    "config": "config/v1.0.0/"
+  },
+  "prompt_files": [
+    "agent_assurance_social.prompt.md",
+    "agent_infirmier_triage.prompt.md",
+    "agent_juge_medical.prompt.md",
+    "agent_medecin_diagnostic.prompt.md",
+    "agent_mongodb_persistence.prompt.md",
+    "agent_router_medical.prompt.md",
+    "agent_superviseur_medical.prompt.md",
+    "agent_synthese_finale.prompt.md",
+    "agent_vlm_ocr.prompt.md"
+  ],
+  "config_files": [
+    "agents.config.json",
+    "hitl.config.json",
+    "kill-switch.config.json",
+    "observability.config.json",
+    "persistence.config.json",
+    "routing.config.json",
+    "workflow.config.json"
+  ],
+  "notes": "Première baseline versionnée. Aucun rollback antérieur disponible pour v1.0.0."
+}
